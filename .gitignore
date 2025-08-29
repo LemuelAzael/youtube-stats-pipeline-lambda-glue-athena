@@ -1,0 +1,3 @@
+# Ignorar carpetas de Jupyter y Python
+__pycache__/
+.ipynb_checkpoints/
