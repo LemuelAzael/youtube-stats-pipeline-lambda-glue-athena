@@ -93,14 +93,16 @@ youtube-stats-pipeline/
 + Datos listos para análisis exploratorio y generación de dashboards.
 
 ## 👤 Autor
-Lemuel Azael Carrillo Barrera
+Lemuel Azael Carrillo Barrera  
 Proyecto para portafolio de ingeniería de datos.
+
+🔗 [Sobre mí](https://www.notion.so/Perfil-profesional-Lemuel-Azael-Carrillo-Barrera-2619ec6ab8528025b300d6099cd92add?source=copy_link)
 
 ## 📚 Desarrollo completo del proyecto
 
 Revisa todo el proceso paso a paso: desde la configuración inicial hasta la ejecución automatizada en AWS.
 
-🔎 [Ver desarrollo completo en Notion](https://www.notion.so/Automated-Pipeline-for-YouTube-Stats-using-AWS-Lambda-Glue-and-Athena-2179ec6ab8528099b8f7c521e8dbc882?source=copy_link)
+🔎 [Ver desarrollo completo en Notion](https://www.notion.so/Automated-Pipeline-for-YouTube-Stats-using-AWS-Lambda-Glue-and-Athena-2619ec6ab852800593bbde53b92a5f83?source=copy_link)
 
 ## 🌐 Portafolio completo
 
